@@ -28,6 +28,7 @@ import geopandas as gp
 import project_constants as pc
 
 
+
 def get_configuration(config_path: str) -> Dict[str, Any]:
     """Load and parse the JSON configuration file.
 
@@ -216,9 +217,9 @@ if __name__ == "__main__":
         format="%(asctime)s [%(levelname)s] %(message)s",
         handlers=[
             logging.FileHandler(os.path.join(
-                pc.LOGS_FOLDER, "calculate-measurement.log"), mode="w"),
+                pc.LOGS_FOLDER, f"{pc.PROJECT_NAME}.log"), mode="w"),
             logging.StreamHandler()
         ]
     )
-    config_path = "../configuration/config.json"
+    config_path = pc.CONFIGURATION_FILE
     run(config_path)

@@ -1,6 +1,27 @@
 name: ut2j-sigma
 channels:
   - conda-forge
+  - defaults
 dependencies:
-  - python=3.13
+  - python=3.10
+  - pip
+
+  - proj>=9
+  - geos>=3.12
+  - gdal>=3.8
+  - geotiff
+  - libgdal
+#  - libproj
+
+  - rasterio
   - geopandas
+  - fiona
+  - shapely
+  - pyproj
+
+  - numpy
+  - pandas
+
+  - tqdm
+  - matplotlib
+  - scipy

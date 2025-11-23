@@ -1,0 +1,30 @@
+{
+  "output_folder": "/home/salah/_WORK/UT2J/20251125/_PROCESSING",
+  "territory": {
+    "key": "communes",
+    "id_field": "INSEE_COM",
+    "read_options": {
+      "filename": "/home/salah/_WORK/UT2J/20251125/_DATA/ADMINEXPRESS_commune_20250101/COMMUNE_D031.shp"
+    }
+  },
+  "descriptors": [
+    {
+      "key": "surf_boisee",
+      "read_options": {
+        "filename": "/home/salah/_WORK/UT2J/20251125/_DATA/BDFORET_formation_vegetale_20190101/FORMATION_VEGETALE.shp"
+      }
+    },
+    {
+      "key": "len_cours_eau",
+      "read_options": {
+        "filename": "/home/salah/_WORK/UT2J/20251125/_DATA/BDTOPAGE_cours_eau_20240101/CoursEau_FXX.shp"
+      }
+    },
+    {
+      "key": "nb_stations",
+      "read_options": {
+        "filename": "/home/salah/_WORK/UT2J/20251125/_DATA/EAUFRANCE_stations_hydrometriques_20240723/StatEntVigiCru_FXX-shp.shp"
+      }
+    }
+  ]
+}
